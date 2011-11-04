@@ -12,6 +12,7 @@ import org.openmarkov.core.action.PNUndoableEditEvent;
 import org.openmarkov.core.action.RemoveLinkEdit;
 import org.openmarkov.core.exception.NotEnoughMemoryException;
 import org.openmarkov.core.learning.metric.Metric;
+import org.openmarkov.core.learning.metric.annotation.MetricType;
 import org.openmarkov.core.learning.util.FrequencyCalculator;
 import org.openmarkov.core.model.network.ProbNet;
 import org.openmarkov.core.model.network.ProbNode;
@@ -23,6 +24,7 @@ import org.openmarkov.core.model.network.Variable;
  * @author fjdiez
  * @version 1.0
  * @since OpenMarkov 1.0 */
+@MetricType(name = "Entropy")
 public class EntropyMetric extends Metric {
 	
     /** HashMap with the entropy of each node. (We do not want to
