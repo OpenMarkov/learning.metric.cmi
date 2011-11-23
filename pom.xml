@@ -29,6 +29,13 @@
 			<artifactId>junit</artifactId>
 			<version>4.10</version>
 		</dependency>
+		
+        <dependency>
+            <groupId>org.openmarkov</groupId>
+            <artifactId>org.openmarkov.learning.io</artifactId>
+            <version>0.0.1</version>
+            <scope>test</scope>
+        </dependency>		
 	</dependencies>
 
 	<repositories>
