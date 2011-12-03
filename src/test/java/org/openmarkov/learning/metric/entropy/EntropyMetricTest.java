@@ -46,7 +46,7 @@ public class EntropyMetricTest {
             variableIndex.add(new Integer(i));
         }
         
-        metric = new EntropyMetric(probNet, database.getCases());
+        metric = new EntropyMetric(probNet, database.getCases(), 0.0);
         
         if (pNESupport == null) {
             this.pNESupport = new PNESupport(probNet, false);
@@ -56,7 +56,7 @@ public class EntropyMetricTest {
 
 	@Test
 	public void testScores() {
-	    assertEquals(expectedScore, metric.getScore(), maxError);	    
+	    assertEquals(expectedScore, metric.score(), maxError);	    
 	}
 
 	@Test
