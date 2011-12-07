@@ -46,7 +46,8 @@ public class EntropyMetricTest {
             variableIndex.add(new Integer(i));
         }
         
-        metric = new EntropyMetric(probNet, database.getCases());
+        metric = new EntropyMetric();
+        metric.init (probNet, database.getCases());
         
         if (pNESupport == null) {
             this.pNESupport = new PNESupport(probNet, false);

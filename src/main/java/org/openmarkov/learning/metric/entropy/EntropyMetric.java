@@ -24,9 +24,9 @@ public class EntropyMetric extends Metric {
      * @param cases <code>double[][]</code> database cases.
      * @throws openmarkov.exceptions.NotEnoughMemoryException
      */
-    public EntropyMetric(ProbNet probNet, int[][] cases) 
+    public EntropyMetric() 
             throws NotEnoughMemoryException {
-        super(probNet, cases);
+        super();
     }
 
 	@Override
