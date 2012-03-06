@@ -19,7 +19,6 @@ import org.junit.Before;
 import org.junit.Test;
 import org.openmarkov.core.action.AddLinkEdit;
 import org.openmarkov.core.action.InvertLinkEdit;
-import org.openmarkov.core.action.PNESupport;
 import org.openmarkov.core.action.RemoveLinkEdit;
 import org.openmarkov.core.exception.NotEnoughMemoryException;
 import org.openmarkov.core.exception.ProbNodeNotFoundException;
@@ -33,8 +32,6 @@ public class EntropyMetricTest {
 	ProbNet probNet;
 	
 	EntropyMetric metric;
-	
-	private PNESupport pNESupport;
 	
 	private String dbFilename = "/learnTestDataBase.dbc";
 	
@@ -80,8 +77,7 @@ public class EntropyMetricTest {
 		AddLinkEdit auxiliarEdition = new AddLinkEdit(probNet,
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
 
-		pNESupport.announceEdit(auxiliarEdition);
-        pNESupport.doEdit(auxiliarEdition);
+		probNet.doEdit(auxiliarEdition);
         
 		InvertLinkEdit edition = new InvertLinkEdit(probNet, 
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
@@ -93,8 +89,7 @@ public class EntropyMetricTest {
 		AddLinkEdit auxiliarEdition = new AddLinkEdit(probNet, 
 				probNet.getVariable("D"), probNet.getVariable("E"), true);
 		
-		pNESupport.announceEdit(auxiliarEdition);
-        pNESupport.doEdit(auxiliarEdition);
+		probNet.doEdit(auxiliarEdition);
         
 		RemoveLinkEdit edition = new RemoveLinkEdit(probNet, 
 				probNet.getVariable("D"), probNet.getVariable("E"), true);
