@@ -54,9 +54,6 @@ public class EntropyMetricTest {
         
         metric = new EntropyMetric();
         metric.init (probNet, database.getCases());
-        
-        probNet.getPNESupport ().addUndoableEditListener(metric);
-
 	}
 
 	@Test
