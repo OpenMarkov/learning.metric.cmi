@@ -22,8 +22,8 @@ import org.openmarkov.core.action.InvertLinkEdit;
 import org.openmarkov.core.action.RemoveLinkEdit;
 import org.openmarkov.core.exception.NotEnoughMemoryException;
 import org.openmarkov.core.exception.ProbNodeNotFoundException;
-import org.openmarkov.core.learning.io.CaseDatabase;
 import org.openmarkov.core.model.network.ProbNet;
+import org.openmarkov.learning.core.io.CaseDatabase;
 import org.openmarkov.learning.io.ElviraDataBaseIO;
 
 
