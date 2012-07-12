@@ -72,10 +72,10 @@
 		
         <dependency>
             <groupId>org.openmarkov</groupId>
-            <artifactId>org.openmarkov.learning.io</artifactId>
-            <version>0.0.2-SNAPSHOT</version>
+            <artifactId>org.openmarkov.io.database.elvira</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
             <scope>test</scope>
-        </dependency>		
+        </dependency> 
 	</dependencies>
 
 	<repositories>
