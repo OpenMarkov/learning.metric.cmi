@@ -23,7 +23,9 @@ import org.openmarkov.core.action.RemoveLinkEdit;
 import org.openmarkov.core.exception.NotEnoughMemoryException;
 import org.openmarkov.core.exception.ProbNodeNotFoundException;
 import org.openmarkov.core.io.database.CaseDatabase;
+import org.openmarkov.core.model.network.NodeType;
 import org.openmarkov.core.model.network.ProbNet;
+import org.openmarkov.core.model.network.Variable;
 import org.openmarkov.io.database.elvira.ElviraDataBaseIO;
 
 
@@ -45,7 +47,12 @@ public class EntropyMetricTest {
 	public void setUp() throws Exception {
         ElviraDataBaseIO databaseIO = new ElviraDataBaseIO ();
         CaseDatabase database = databaseIO.load(getClass().getResource (dbFilename).getFile ());
-        probNet = database.getProbNet ();
+        probNet = new ProbNet ();
+        
+        for(Variable variable: database.getVariables ())
+        {
+            probNet.addVariable (variable, NodeType.CHANCE);
+        }        
 
         ArrayList<Integer> variableIndex = new ArrayList<Integer>();
         for (int i = 0; i < probNet.getNumNodes(); i++){
