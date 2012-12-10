@@ -9,10 +9,6 @@
 
 package org.openmarkov.learning.metric.entropy;
 
-import java.util.HashMap;
-
-import org.openmarkov.core.exception.NotEnoughMemoryException;
-import org.openmarkov.core.model.network.ProbNet;
 import org.openmarkov.core.model.network.potential.TablePotential;
 import org.openmarkov.learning.algorithm.scoreAndSearch.metric.Metric;
 import org.openmarkov.learning.algorithm.scoreAndSearch.metric.annotation.MetricType;
@@ -33,8 +29,7 @@ public class EntropyMetric extends Metric {
      * @param cases <code>double[][]</code> database cases.
      * @throws openmarkov.exceptions.NotEnoughMemoryException
      */
-    public EntropyMetric() 
-            throws NotEnoughMemoryException {
+    public EntropyMetric() {
         super();
     }
 
