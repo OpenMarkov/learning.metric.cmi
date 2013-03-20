@@ -64,7 +64,7 @@ public class EntropyMetricTest {
 
 	@Test
 	public void testScores() {
-	    assertEquals(expectedScore, metric.score(), maxError);	    
+	    assertEquals(expectedScore, metric.getScore(), maxError);	    
 	}
 
 	@Test
@@ -72,7 +72,7 @@ public class EntropyMetricTest {
 			ProbNodeNotFoundException {
 		AddLinkEdit edition = new AddLinkEdit(probNet, 
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
-		assertEquals(expectedScoreLinkAdded, metric.score(edition), maxError);
+		assertEquals(expectedScoreLinkAdded, metric.getScore(edition), maxError);
 	}
 
 	@Test
@@ -84,7 +84,7 @@ public class EntropyMetricTest {
         
 		InvertLinkEdit edition = new InvertLinkEdit(probNet, 
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
-		assertEquals(expectedScoreLinkInverted, metric.score(edition), maxError);
+		assertEquals(expectedScoreLinkInverted, metric.getScore(edition), maxError);
 	}
 	
 	@Test
@@ -96,6 +96,6 @@ public class EntropyMetricTest {
         
 		RemoveLinkEdit edition = new RemoveLinkEdit(probNet, 
 				probNet.getVariable("D"), probNet.getVariable("E"), true);
-		assertEquals(expectedScoreLinkRemoved, metric.score(edition), maxError);
+		assertEquals(expectedScoreLinkRemoved, metric.getScore(edition), maxError);
 	}
 }
