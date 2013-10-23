@@ -59,7 +59,7 @@ public class EntropyMetricTest {
         }
         
         metric = new EntropyMetric();
-        metric.init (probNet, database.getCases());
+        metric.init (probNet, database);
 	}
 
 	@Test
