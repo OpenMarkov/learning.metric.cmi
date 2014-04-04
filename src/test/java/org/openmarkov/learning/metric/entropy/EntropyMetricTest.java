@@ -20,7 +20,7 @@ import org.junit.Test;
 import org.openmarkov.core.action.AddLinkEdit;
 import org.openmarkov.core.action.InvertLinkEdit;
 import org.openmarkov.core.action.RemoveLinkEdit;
-import org.openmarkov.core.exception.ProbNodeNotFoundException;
+import org.openmarkov.core.exception.NodeNotFoundException;
 import org.openmarkov.core.io.database.CaseDatabase;
 import org.openmarkov.core.model.network.NodeType;
 import org.openmarkov.core.model.network.ProbNet;
@@ -69,7 +69,7 @@ public class EntropyMetricTest {
 
 	@Test
 	public void testScoreLinkAdded() throws  
-			ProbNodeNotFoundException {
+			NodeNotFoundException {
 		AddLinkEdit edition = new AddLinkEdit(probNet, 
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
 		assertEquals(expectedScoreLinkAdded, metric.getScore(edition), maxError);
