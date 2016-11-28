@@ -42,18 +42,6 @@
 	<dependencies>
 		<dependency>
 			<groupId>org.openmarkov</groupId>
-			<artifactId>org.openmarkov.core</artifactId>
-			<version>0.1.6-SNAPSHOT</version>
-		</dependency>
-
-		<dependency>
-			<groupId>org.openmarkov</groupId>
-			<artifactId>org.openmarkov.learning.core</artifactId>
-			<version>0.1.6-SNAPSHOT</version>
-		</dependency>
-
-		<dependency>
-			<groupId>org.openmarkov</groupId>
 			<artifactId>org.openmarkov.learning.algorithm.scoreAndSearch</artifactId>
 			<version>0.1.6-SNAPSHOT</version>
 		</dependency>
