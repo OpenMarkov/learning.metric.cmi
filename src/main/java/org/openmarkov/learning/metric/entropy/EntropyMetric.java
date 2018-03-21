@@ -11,22 +11,22 @@ import org.openmarkov.core.model.network.potential.TablePotential;
 import org.openmarkov.learning.algorithm.scoreAndSearch.metric.Metric;
 import org.openmarkov.learning.algorithm.scoreAndSearch.metric.annotation.MetricType;
 
-/** This class implements the Entropy metric.
+/**
+ * This class implements the Entropy metric.
+ *
  * @author joliva
  * @author manuel
  * @author fjdiez
  * @version 1.0
- * @since OpenMarkov 1.0 */
-@MetricType(name = "Entropy")
-public class EntropyMetric extends Metric {
-	
+ * @since OpenMarkov 1.0
+ */
+@MetricType(name = "Entropy") public class EntropyMetric extends Metric {
 
-    public EntropyMetric() {
-        super();
-    }
+	public EntropyMetric() {
+		super();
+	}
 
-	@Override
-	public double score(TablePotential tablePotential) {
+	@Override public double score(TablePotential tablePotential) {
 		double n_ij;
 		double n_ijk;
 		int position = 0;
