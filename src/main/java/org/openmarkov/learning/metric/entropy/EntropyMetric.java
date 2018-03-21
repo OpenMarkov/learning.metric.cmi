@@ -20,13 +20,7 @@ import org.openmarkov.learning.algorithm.scoreAndSearch.metric.annotation.Metric
 @MetricType(name = "Entropy")
 public class EntropyMetric extends Metric {
 	
-    //Constructor
-    /**
-     * After constructing the metric, we evaluate the given net.
-     * @param probNet <code>ProbNet</code> to evaluate.
-     * @param cases <code>double[][]</code> database cases.
-     * @throws openmarkov.exceptions.NotEnoughMemoryException
-     */
+
     public EntropyMetric() {
         super();
     }
