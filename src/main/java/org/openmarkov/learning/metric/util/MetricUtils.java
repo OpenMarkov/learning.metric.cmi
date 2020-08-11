@@ -49,6 +49,21 @@ public class MetricUtils {
     }
 
 
+    public static int getIndexOfMaxValue(double[] probs){
+        int hProbClass=0;
+        double max=0.0;
+
+        for(int i=0; i< probs.length; i++){
+            if(probs[i]>max){
+                max=probs[i];
+                hProbClass=i;
+            }
+        }
+
+        return hProbClass;
+    }
+
+
     public static TablePotential getAbsoluteFrequencies(ProbNet probNet, CaseDatabase caseDatabase, Node node,
                                                  List<Variable> variables, int[][] cases) {
         int parentsConfigurations = 1;

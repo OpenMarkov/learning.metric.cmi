@@ -44,6 +44,9 @@ public class MutualInformationMetric extends Metric {
 
 	protected String classVariable;
 	protected MetricUtils utils;
+	protected double alpha;
+
+
 
 	@Override public double score(TablePotential tablePotential) {
 
@@ -131,6 +134,10 @@ public class MutualInformationMetric extends Metric {
 
 	public void setClassVariable(String classVariable) {
 		this.classVariable = classVariable;
+	}
+
+	public void setAlpha(double alpha) {
+		this.alpha = alpha;
 	}
 
 }
